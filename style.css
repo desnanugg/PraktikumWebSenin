@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+.judul {
+    text-align: center;
+    color: darkblue;
+}
+
+.halo {
+    color: green;
+}
+
+.nama {
+    color: red;
+    font-weight: bold;
+}
+
+.highlight {
+    font-style: italic;
+    color: orange;
+}
+
+ul {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.1);
+}
+
+.kotak-info {
+    margin-top: 20px;
+    background-color: #e6f7ff;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+}
